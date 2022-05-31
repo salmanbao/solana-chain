@@ -1,0 +1,5 @@
+./ledger/
+./init-completed
+./solana-validator.log
+config.bat
+node_modules
